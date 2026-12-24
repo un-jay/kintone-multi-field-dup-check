@@ -65,7 +65,7 @@ npm run pack                                         # dist/plugin.zip ができ
 
 ## 開発の進め方
 
-作るものは作者が決め、設計、実装、テスト、文書の作成にClaude Codeを使いました。
+個人制作です。Claude Codeを活用して開発しました。
 
 ## 参考にした公式ドキュメント
 
