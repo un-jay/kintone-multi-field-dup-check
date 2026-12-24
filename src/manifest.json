@@ -1,0 +1,22 @@
+{
+  "manifest_version": 1,
+  "version": "1.0.1",
+  "type": "APP",
+  "name": {
+    "ja": "複数項目 重複チェック",
+    "en": "Multi-field Duplicate Check"
+  },
+  "description": {
+    "ja": "複数の項目の組み合わせで重複レコードを見つけ、保存を止めるか、確認を表示します。",
+    "en": "Finds duplicate records by a combination of fields, then blocks saving or asks for confirmation."
+  },
+  "icon": "image/icon.png",
+  "desktop": { "js": ["js/core.js", "js/events.js"] },
+  "mobile": { "js": ["js/core.js", "js/events.js"] },
+  "config": {
+    "html": "html/config.html",
+    "js": ["js/core.js", "js/config.js"],
+    "css": ["css/config.css"],
+    "required_params": ["rules"]
+  }
+}

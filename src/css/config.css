@@ -1,0 +1,114 @@
+.dupcheck {
+  max-width: 720px;
+  padding: 8px 0 32px;
+  color: #333;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.dupcheck-lead {
+  margin: 0 0 16px;
+}
+.dupcheck-status {
+  margin-bottom: 16px;
+}
+.dupcheck-rule {
+  margin-bottom: 16px;
+  padding: 16px 20px 20px;
+  border: 1px solid #d4d7d7;
+  border-radius: 6px;
+  background: #fff;
+}
+.dupcheck-rule-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.dupcheck-rule-head h3 {
+  margin: 0;
+  font-size: 16px;
+}
+.dupcheck-label {
+  margin: 16px 0 6px;
+  font-weight: bold;
+}
+.dupcheck-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.dupcheck-select,
+.dupcheck-text {
+  box-sizing: border-box;
+  height: 40px;
+  padding: 0 10px;
+  border: 1px solid #b5b9b9;
+  border-radius: 4px;
+  background: #fff;
+  color: #333;
+  font-size: 14px;
+}
+.dupcheck-select {
+  flex: 1;
+  min-width: 0;
+}
+.dupcheck-text {
+  width: 100%;
+}
+.dupcheck-choice {
+  display: block;
+  margin: 4px 0;
+  cursor: pointer;
+}
+.dupcheck-note {
+  margin-top: 4px;
+  color: #5c6363;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.dupcheck-button {
+  min-height: 40px;
+  padding: 0 18px;
+  border: 1px solid #b5b9b9;
+  border-radius: 4px;
+  background: #fff;
+  color: #1f5f99;
+  font-size: 14px;
+  cursor: pointer;
+}
+.dupcheck-button-primary {
+  border-color: #1f6fb5;
+  background: #1f6fb5;
+  color: #fff;
+}
+.dupcheck-link {
+  padding: 4px;
+  border: 0;
+  background: none;
+  color: #1f5f99;
+  font-size: 13px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.dupcheck-button:disabled,
+.dupcheck-link:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.dupcheck :focus-visible {
+  outline: 2px solid #1f6fb5;
+  outline-offset: 2px;
+}
+.dupcheck-errors {
+  margin-top: 16px;
+  padding: 12px 16px;
+  border-left: 4px solid #c0392b;
+  background: #fdf1ef;
+  color: #8e2418;
+}
+.dupcheck-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}

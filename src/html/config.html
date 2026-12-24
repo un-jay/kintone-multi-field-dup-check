@@ -1,0 +1,22 @@
+<div class="dupcheck">
+  <p class="dupcheck-lead">
+    選んだ項目の組み合わせが同じレコードがあるとき、保存を止めるか、確認を表示します。項目のどれかが空のレコードは確認しません。
+  </p>
+  <div id="dupcheck-status" class="dupcheck-status" role="status">項目を読み込んでいます。</div>
+  <div id="dupcheck-rules"></div>
+  <button type="button" id="dupcheck-add-rule" class="dupcheck-button" disabled>
+    ルールを追加
+  </button>
+  <div id="dupcheck-errors" class="dupcheck-errors" role="alert" hidden></div>
+  <div class="dupcheck-actions">
+    <button type="button" id="dupcheck-cancel" class="dupcheck-button">キャンセル</button>
+    <button
+      type="button"
+      id="dupcheck-save"
+      class="dupcheck-button dupcheck-button-primary"
+      disabled
+    >
+      保存する
+    </button>
+  </div>
+</div>

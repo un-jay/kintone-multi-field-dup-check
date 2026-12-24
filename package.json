@@ -1,0 +1,20 @@
+{
+  "name": "kintone-multi-field-dup-check",
+  "version": "1.0.1",
+  "private": true,
+  "description": "複数の項目の組み合わせで重複レコードを見つけるkintoneプラグイン",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "pack": "cli-kintone plugin pack --input src/manifest.json --output dist/plugin.zip --private-key private.ppk"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@kintone/cli": "^1.22.8",
+    "jsdom": "^31.3.0"
+  },
+  "overrides": {
+    "axios": "^1.23.0"
+  }
+}
